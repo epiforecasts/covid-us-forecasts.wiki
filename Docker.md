@@ -2,7 +2,7 @@ First login into the GitHub package repository using your GitHub credentials (if
 
 ```bash
 # docker login docker.pkg.github.com
-docker pull docker.pkg.github.com/epiforecasts/covid-us-forecasts/covidusforecasts:latest
+docker pull docker.pkg.github.com/epiforecasts/covid-us-forecasts/covid-us-forecasts:latest
 docker tag docker.pkg.github.com/epiforecasts/covid-us-forecasts/covid-us-forecasts:latest covidusforecasts
 ```
 To run the docker image run:
